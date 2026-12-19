@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Tab</title>
+  <link rel="preconnect" href="https://www.google.com">
+  <link rel="dns-prefetch" href="https://www.google.com">
+  <link rel="preconnect" href="https://www.bing.com">
+  <link rel="dns-prefetch" href="https://www.bing.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-layer" id="bgLayerA" aria-hidden="true"></div>
+  <div class="bg-layer" id="bgLayerB" aria-hidden="true"></div>
+  <div class="bg-scrim" id="bgScrim" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <nav class="top-links" id="topLinksNav" aria-label="Quick links"></nav>
+  </header>
+
+  <main class="ntp-main">
+    <div class="logo-container">
+      <svg class="google-logo" viewBox="0 0 280 94" role="img" aria-label="Google" xmlns="http://www.w3.org/2000/svg">
+        <!-- G -->
+        <path class="logo-blue" d="M35.85 33.42V42.96H58.68C57.99 48.35 56.20 52.30 53.47 55.02C50.14 58.35 44.93 62.01 35.85 62.01C21.81 62.01 10.84 50.69 10.84 36.65C10.84 22.61 21.81 11.29 35.85 11.29C43.42 11.29 48.95 14.27 53.03 18.11L59.75 11.39C54.07 5.95 46.50 1.77 35.85 1.77C16.58 1.77 0.37 17.46 0.37 36.65C0.37 55.84 16.58 71.53 35.85 71.53C46.25 71.53 54.07 68.12 60.20 61.73C66.50 55.43 68.49 46.56 68.49 39.40C68.49 37.18 68.31 35.13 67.98 33.42H35.85Z"/>
+        <!-- o (1) -->
+        <path class="logo-red" fill-rule="evenodd" d="M95.6 26.3A22.6 22.6 0 1 0 95.6 71.5A22.6 22.6 0 1 0 95.6 26.3ZM95.6 35.2A12.7 13.7 0 1 0 95.6 62.6A12.7 13.7 0 1 0 95.6 35.2Z"/>
+        <!-- o (2) -->
+        <path class="logo-yellow" fill-rule="evenodd" d="M144.9 26.3A22.6 22.6 0 1 0 144.9 71.5A22.6 22.6 0 1 0 144.9 26.3ZM144.9 35.2A12.7 13.7 0 1 0 144.9 62.6A12.7 13.7 0 1 0 144.9 35.2Z"/>
+        <!-- g -->
+        <path class="logo-blue" fill-rule="evenodd" d="M205.2 27.7H214.6V68.3C214.6 85.4 204.5 92.0 192.6 92.0C181.4 92.0 174.7 84.3 172.2 78.3L180.8 74.7C182.4 78.5 186.3 83.1 192.6 83.1C200.4 83.1 205.2 78.3 205.2 69.6V66.4H204.9C202.7 69.1 198.4 71.5 193.0 71.5C181.6 71.5 171.2 61.6 171.2 48.9C171.2 36.1 181.6 26.3 193.0 26.3C198.4 26.3 202.7 28.7 204.9 31.3H205.2V27.7ZM193.7 62.6C200.5 62.6 205.9 56.9 205.9 48.9C205.9 40.8 200.5 35.2 193.7 35.2C186.8 35.2 181.1 40.8 181.1 48.9C181.1 56.9 186.8 62.6 193.7 62.6Z"/>
+        <!-- l -->
+        <path class="logo-green" d="M220.2 3.5H230.0V70.2H220.2Z"/>
+        <!-- e -->
+        <path class="logo-red" fill-rule="evenodd" d="M278.95 44.76L246.6 57.18A12.7 13.7 0 0 0 267.47 56.16L275.87 60.88A22.6 22.6 0 1 1 278.95 44.76ZM244.0 49.58A12.7 13.7 0 0 1 266.95 40.76Z"/>
+      </svg>
+    </div>
+
+    <section class="search-section" aria-label="Google Search">
+      <div class="search-wrapper" id="searchWrapper">
+        <div class="search-card" id="searchCard">
+          <form class="search-form" id="searchForm" autocomplete="off" role="search">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.5 14H14.71L14.43 13.73C15.41 12.59 16 11.11 16 9.5C16 5.91 13.09 3 9.5 3C5.91 3 3 5.91 3 9.5C3 13.09 5.91 16 9.5 16C11.11 16 12.59 15.41 13.73 14.43L14 14.71V15.5L19 20.49L20.49 19L15.5 14ZM9.5 14C7.01 14 5 11.99 5 9.5C5 7.01 7.01 5 9.5 5C11.99 5 14 7.01 14 9.5C14 11.99 11.99 14 9.5 14Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search Google or type a URL"
+              aria-label="Search Google or type a URL"
+              aria-autocomplete="list"
+              aria-controls="suggestionsList"
+              aria-expanded="false"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              autofocus
+            >
+          </form>
+          <div class="suggestions-divider" id="suggestionsDivider" aria-hidden="true"></div>
+          <ul class="suggestions-list" id="suggestionsList" role="listbox" aria-label="Search suggestions"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="shortcuts-section" aria-label="Shortcuts">
+      <div class="shortcuts-grid" id="shortcutsGrid"></div>
+    </section>
+  </main>
+
+  <a
+    class="bg-attribution"
+    id="bgAttribution"
+    href="https://www.bing.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    hidden
+  >
+    <svg class="bg-attribution-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M3.9 12C3.9 10.29 5.29 8.9 7 8.9H11V7H7C4.24 7 2 9.24 2 12C2 14.76 4.24 17 7 17H11V15.1H7C5.29 15.1 3.9 13.71 3.9 12ZM8 13H16V11H8V13ZM17 7H13V8.9H17C18.71 8.9 20.1 10.29 20.1 12C20.1 13.71 18.71 15.1 17 15.1H13V17H17C19.76 17 22 14.76 22 12C22 9.24 19.76 7 17 7Z" fill="currentColor"/>
+    </svg>
+    <span class="bg-attribution-text" id="bgAttributionText"></span>
+  </a>
+
+  <button
+    type="button"
+    class="customize-btn"
+    id="customizeBtn"
+    aria-label="Customize this page"
+    aria-expanded="false"
+    aria-controls="customizeDrawer"
+  >
+    <svg class="customize-btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M3 17.25V21H6.75L17.81 9.94L14.06 6.19L3 17.25ZM20.71 7.04C21.1 6.65 21.1 6.02 20.71 5.63L18.37 3.29C17.98 2.9 17.35 2.9 16.96 3.29L15.13 5.12L18.88 8.87L20.71 7.04Z" fill="currentColor"/>
+    </svg>
+    <span class="customize-btn-label">Customize</span>
+  </button>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside
+    class="customize-drawer"
+    id="customizeDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <h2 id="drawerTitle">Customize</h2>
+      <button type="button" class="icon-close-btn" id="drawerCloseBtn" aria-label="Close panel">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <section class="drawer-section">
+        <h3 class="drawer-section-title">Appearance</h3>
+        <div class="segmented-control" role="radiogroup" aria-label="Theme">
+          <button type="button" class="segmented-option" id="themeDarkBtn" data-theme-choice="dark" role="radio" aria-checked="true">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 3C7.03 3 3 7.03 3 12C3 16.97 7.03 21 12 21C16.97 21 21 16.97 21 12C21 11.54 20.96 11.08 20.9 10.64C19.92 12.01 18.32 12.9 16.5 12.9C13.52 12.9 11.1 10.48 11.1 7.5C11.1 5.69 11.99 4.08 13.36 3.1C12.92 3.04 12.46 3 12 3Z" fill="currentColor"/>
+            </svg>
+            <span>Dark</span>
+          </button>
+          <button type="button" class="segmented-option" id="themeLightBtn" data-theme-choice="light" role="radio" aria-checked="false">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 7C9.24 7 7 9.24 7 12C7 14.76 9.24 17 12 17C14.76 17 17 14.76 17 12C17 9.24 14.76 7 12 7ZM12 2L13.09 5.26L12 4.8L10.91 5.26L12 2ZM12 22L10.91 18.74L12 19.2L13.09 18.74L12 22ZM2 12L5.26 10.91L4.8 12L5.26 13.09L2 12ZM22 12L18.74 13.09L19.2 12L18.74 10.91L22 12ZM4.93 4.93L7.76 6.34L6.34 7.76L4.93 4.93ZM19.07 19.07L16.24 17.66L17.66 16.24L19.07 19.07ZM19.07 4.93L17.66 7.76L16.24 6.34L19.07 4.93ZM4.93 19.07L6.34 16.24L7.76 17.66L4.93 19.07Z" fill="currentColor"/>
+            </svg>
+            <span>Light</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="drawer-section">
+        <h3 class="drawer-section-title">Background Mode</h3>
+        <div class="bg-mode-chips" role="radiogroup" aria-label="Background mode">
+          <button type="button" class="mode-chip" id="modeNoneBtn" data-bg-mode="none" role="radio" aria-checked="true">Solid</button>
+          <button type="button" class="mode-chip" id="modeFixedBtn" data-bg-mode="fixed" role="radio" aria-checked="false">Fixed</button>
+          <button type="button" class="mode-chip" id="modeDailyBtn" data-bg-mode="daily" role="radio" aria-checked="false">Daily</button>
+          <button type="button" class="mode-chip" id="modePerTabBtn" data-bg-mode="per_tab" role="radio" aria-checked="false">Every Tab</button>
+        </div>
+      </section>
+
+      <section class="drawer-section">
+        <div class="drawer-section-header">
+          <h3 class="drawer-section-title">Bing Gallery</h3>
+          <span class="drawer-section-meta" id="bingGalleryMeta">Last 8 days</span>
+        </div>
+        <div class="bing-gallery-grid" id="bingGalleryGrid" role="list" aria-label="Bing wallpaper gallery"></div>
+        <div class="gallery-status" id="bingGalleryStatus" hidden>
+          <span id="bingGalleryStatusText"></span>
+          <button type="button" class="gallery-retry-btn" id="bingRetryBtn" hidden>Try again</button>
+        </div>
+      </section>
+
+      <section class="drawer-section">
+        <h3 class="drawer-section-title">Upload Custom Image</h3>
+        <button type="button" class="local-bg-card" id="bgPreviewBox" aria-label="Set uploaded image as fixed background" hidden>
+          <img class="local-bg-thumb" id="bgPreviewImg" alt="Uploaded custom background preview">
+          <span class="local-bg-info">
+            <span class="local-bg-title">Custom Image</span>
+            <span class="local-bg-sub">Click to apply</span>
+          </span>
+          <span class="gallery-check local-bg-check" id="bgUploadActiveCheck" aria-hidden="true" hidden>
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 16.17L4.83 12L3.41 13.41L9 19L21 7L19.59 5.59L9 16.17Z" fill="currentColor"/>
+            </svg>
+          </span>
+        </button>
+
+        <input type="file" id="bgFileInput" accept="image/*" hidden>
+
+        <div class="bg-actions">
+          <button type="button" class="drawer-btn drawer-btn-primary" id="bgUploadBtn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M19 7V9.99S17.01 10 17 9.99V7H14C14 7 14.01 5.01 14 5H17V2H19V5H22V7H19ZM16 11V8H13V5H5C3.9 5 3 5.9 3 7V19C3 20.1 3.9 21 5 21H17C18.1 21 19 20.1 19 19V11H16ZM5 19L8 15L10 18L13 14L17 19H5Z" fill="currentColor"/>
+            </svg>
+            <span>Upload Image</span>
+          </button>
+          <button type="button" class="drawer-btn drawer-btn-ghost" id="bgRemoveBtn" disabled>
+            Remove
+          </button>
+        </div>
+
+        <p class="drawer-feedback" id="bgFeedback" role="status" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="drawer-section">
+        <div class="drawer-section-header">
+          <h3 class="drawer-section-title">Top Links (Max 3)</h3>
+          <button type="button" class="section-add-btn" id="topLinkAddBtn">+ Add Link</button>
+        </div>
+
+        <ul class="top-links-manager" id="topLinksManagerList" aria-label="Top links list"></ul>
+        <p class="top-links-empty" id="topLinksEmpty" hidden>No top links added.</p>
+
+        <form class="inline-link-form" id="topLinkForm" novalidate hidden>
+          <input
+            type="text"
+            id="topLinkNameInput"
+            class="inline-input"
+            placeholder="Name (e.g. Outlook)"
+            aria-label="Link name"
+            maxlength="32"
+            autocomplete="off"
+          >
+          <input
+            type="text"
+            id="topLinkUrlInput"
+            class="inline-input"
+            placeholder="URL (e.g. outlook.live.com)"
+            aria-label="Link URL"
+            maxlength="2048"
+            autocomplete="off"
+            required
+          >
+          <p class="form-error" id="topLinkFormError" role="alert" hidden></p>
+          <div class="inline-form-actions">
+            <button type="button" class="drawer-btn drawer-btn-ghost" id="topLinkCancelBtn">Cancel</button>
+            <button type="submit" class="drawer-btn drawer-btn-primary" id="topLinkSaveBtn" disabled>Save</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="shortcutModalBackdrop" hidden>
+    <div class="modal" id="shortcutModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 class="modal-title" id="modalTitle">Add shortcut</h2>
+      <form class="modal-form" id="shortcutForm" novalidate>
+        <div class="form-field">
+          <label class="form-label" for="shortcutNameInput">Name</label>
+          <input
+            type="text"
+            id="shortcutNameInput"
+            class="form-input"
+            placeholder="e.g. GitHub"
+            maxlength="60"
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="shortcutUrlInput">URL</label>
+          <input
+            type="text"
+            id="shortcutUrlInput"
+            class="form-input"
+            placeholder="e.g. https://github.com"
+            maxlength="2048"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <p class="form-error" id="shortcutFormError" role="alert" hidden></p>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="modalCancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="modalSaveBtn" disabled>Done</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

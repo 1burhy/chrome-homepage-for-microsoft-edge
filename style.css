@@ -1,0 +1,1626 @@
+/* ==========================================================================
+   Chrome Homepage for Edge — Themes & Variables
+   ========================================================================== */
+
+:root,
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #0f0f0f;
+  --text-primary: #e8eaed;
+  --text-secondary: #9aa0a6;
+  --link-color: #e8eaed;
+
+  --search-bg: #202124;
+  --search-bg-hover: #28292c;
+  --search-text: #e8eaed;
+  --search-placeholder: #9aa0a6;
+  --search-icon: #9aa0a6;
+  --search-border: rgba(255, 255, 255, 0.09);
+  --search-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  --search-shadow-open: 0 6px 20px rgba(0, 0, 0, 0.65);
+  --divider-color: rgba(255, 255, 255, 0.12);
+  --suggestion-hover: rgba(255, 255, 255, 0.08);
+
+  --tile-hover-bg: rgba(255, 255, 255, 0.08);
+  --tile-icon-bg: #202124;
+  --tile-add-bg: #28292d;
+  --tile-add-icon: #e8eaed;
+  --tile-menu-btn-hover: rgba(255, 255, 255, 0.14);
+
+  --surface-bg: #202124;
+  --surface-elevated: #292a2d;
+  --surface-border: rgba(255, 255, 255, 0.12);
+  --surface-hover: rgba(255, 255, 255, 0.08);
+  --surface-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
+
+  --accent: #8ab4f8;
+  --accent-hover: #a6c8ff;
+  --accent-text: #202124;
+  --danger: #f28b82;
+
+  --customize-bg: rgba(24, 24, 24, 0.68);
+  --customize-bg-hover: rgba(38, 38, 38, 0.86);
+  --customize-text: #e8eaed;
+  --customize-border: rgba(255, 255, 255, 0.14);
+  --customize-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+
+  --drawer-bg: rgba(24, 24, 24, 0.88);
+  --drawer-border: rgba(255, 255, 255, 0.08);
+  --drawer-shadow: -8px 0 32px rgba(0, 0, 0, 0.45);
+  --control-bg: rgba(255, 255, 255, 0.06);
+  --control-hover: rgba(255, 255, 255, 0.1);
+  --control-active-bg: rgba(255, 255, 255, 0.14);
+  --control-active-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --chip-active-bg: rgba(138, 180, 248, 0.16);
+  --chip-active-border: rgba(138, 180, 248, 0.55);
+  --chip-active-text: #a8c7fa;
+  --scrollbar-thumb: rgba(255, 255, 255, 0.18);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.34);
+
+  --input-bg: #17181a;
+  --input-border: rgba(255, 255, 255, 0.18);
+  --input-border-focus: #8ab4f8;
+
+  --backdrop-bg: rgba(0, 0, 0, 0.6);
+  --menu-shadow: 0 4px 16px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --page-bg: #faf9f9;
+  --text-primary: #202124;
+  --text-secondary: #5f6368;
+  --link-color: #202124;
+
+  --search-bg: #ffffff;
+  --search-bg-hover: #ffffff;
+  --search-text: #202124;
+  --search-placeholder: #5f6368;
+  --search-icon: #5f6368;
+  --search-border: rgba(32, 33, 36, 0.08);
+  --search-shadow: 0 1px 6px rgba(32, 33, 36, 0.22);
+  --search-shadow-open: 0 4px 16px rgba(32, 33, 36, 0.26);
+  --divider-color: #e8eaed;
+  --suggestion-hover: rgba(32, 33, 36, 0.06);
+
+  --tile-hover-bg: rgba(32, 33, 36, 0.08);
+  --tile-icon-bg: #f1f3f4;
+  --tile-add-bg: #f1f3f4;
+  --tile-add-icon: #202124;
+  --tile-menu-btn-hover: rgba(32, 33, 36, 0.1);
+
+  --surface-bg: #ffffff;
+  --surface-elevated: #ffffff;
+  --surface-border: rgba(32, 33, 36, 0.12);
+  --surface-hover: rgba(32, 33, 36, 0.06);
+  --surface-shadow: 0 8px 28px rgba(32, 33, 36, 0.2);
+
+  --accent: #1a73e8;
+  --accent-hover: #1765cc;
+  --accent-text: #ffffff;
+  --danger: #d93025;
+
+  --customize-bg: rgba(255, 255, 255, 0.76);
+  --customize-bg-hover: rgba(255, 255, 255, 0.94);
+  --customize-text: #202124;
+  --customize-border: rgba(32, 33, 36, 0.12);
+  --customize-shadow: 0 2px 10px rgba(32, 33, 36, 0.14);
+
+  --drawer-bg: rgba(250, 249, 249, 0.86);
+  --drawer-border: rgba(0, 0, 0, 0.08);
+  --drawer-shadow: -8px 0 28px rgba(32, 33, 36, 0.12);
+  --control-bg: rgba(0, 0, 0, 0.05);
+  --control-hover: rgba(0, 0, 0, 0.08);
+  --control-active-bg: #ffffff;
+  --control-active-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  --chip-active-bg: rgba(26, 115, 232, 0.1);
+  --chip-active-border: rgba(26, 115, 232, 0.5);
+  --chip-active-text: #1a73e8;
+  --scrollbar-thumb: rgba(0, 0, 0, 0.18);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.34);
+
+  --input-bg: #f8f9fa;
+  --input-border: #dadce0;
+  --input-border-focus: #1a73e8;
+
+  --backdrop-bg: rgba(0, 0, 0, 0.45);
+  --menu-shadow: 0 4px 16px rgba(32, 33, 36, 0.22);
+}
+
+/* ==========================================================================
+   Base Reset & Page Layout
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* ==========================================================================
+   Background Image (Dual-Layer Crossfade) & Readability Scrim
+   ========================================================================== */
+
+.bg-layer,
+.bg-scrim {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-layer {
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  will-change: opacity;
+  transition: opacity 0.36s ease;
+}
+
+.bg-layer.is-visible {
+  opacity: 1;
+}
+
+.bg-layer.is-top {
+  z-index: 1;
+}
+
+.bg-scrim {
+  z-index: 2;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.28) 0%,
+    rgba(0, 0, 0, 0.34) 50%,
+    rgba(0, 0, 0, 0.46) 100%
+  );
+  opacity: 0;
+  transition: opacity 0.32s ease;
+}
+
+html.has-bg-image .bg-scrim {
+  opacity: 1;
+}
+
+html.has-bg-image .top-link,
+html.has-bg-image .shortcut-title {
+  color: #ffffff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+}
+
+html.has-bg-image .shortcut-tile:hover,
+html.has-bg-image .shortcut-tile.menu-open {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+html.has-bg-image .shortcut-menu-btn {
+  color: #ffffff;
+}
+
+html.has-bg-image .shortcut-menu-btn:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+html.has-bg-image[data-theme="light"] .shortcut-icon-circle {
+  background-color: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+html.has-bg-image[data-theme="dark"] .shortcut-icon-circle {
+  background-color: rgba(32, 33, 36, 0.92);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.32);
+}
+
+/* ==========================================================================
+   Top Bar
+   ========================================================================== */
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 18px 24px;
+  pointer-events: none;
+}
+
+.top-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  pointer-events: auto;
+}
+
+.top-link {
+  color: var(--link-color);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 24px;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: opacity 0.15s ease;
+}
+
+.top-link:hover {
+  text-decoration: underline;
+}
+
+.top-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ==========================================================================
+   Main Content & Logo
+   ========================================================================== */
+
+.ntp-main {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: max(64px, 20.5vh) 16px 72px;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 36px;
+  user-select: none;
+}
+
+.google-logo {
+  height: 92px;
+  width: auto;
+  display: block;
+}
+
+/* Light theme (no background image): classic 4-color Google logo */
+html[data-theme="light"]:not(.has-bg-image) .google-logo .logo-blue {
+  fill: #4285f4;
+}
+
+html[data-theme="light"]:not(.has-bg-image) .google-logo .logo-red {
+  fill: #ea4335;
+}
+
+html[data-theme="light"]:not(.has-bg-image) .google-logo .logo-yellow {
+  fill: #fbbc05;
+}
+
+html[data-theme="light"]:not(.has-bg-image) .google-logo .logo-green {
+  fill: #34a853;
+}
+
+/* Dark theme or active background image: white logo */
+html[data-theme="dark"] .google-logo path,
+html.has-bg-image .google-logo path {
+  fill: #ffffff;
+}
+
+html.has-bg-image .google-logo {
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.25));
+}
+
+/* ==========================================================================
+   Search Box & Live Suggestions
+   ========================================================================== */
+
+.search-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.search-wrapper {
+  position: relative;
+  width: min(561px, calc(100vw - 32px));
+  height: 46px;
+  z-index: 20;
+}
+
+.search-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--search-bg);
+  border: 1px solid var(--search-border);
+  border-radius: 24px;
+  box-shadow: var(--search-shadow);
+  overflow: hidden;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.search-card:hover {
+  background-color: var(--search-bg-hover);
+  box-shadow: var(--search-shadow-open);
+}
+
+.search-card:focus-within {
+  box-shadow: var(--search-shadow-open);
+}
+
+.search-wrapper.is-open .search-card {
+  background-color: var(--search-bg);
+  box-shadow: var(--search-shadow-open);
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 18px 0 16px;
+  border-radius: 24px;
+}
+
+.search-wrapper.is-open .search-form {
+  border-radius: 24px 24px 0 0;
+}
+
+.search-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--search-icon);
+  margin-right: 14px;
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--search-text);
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.search-input::placeholder {
+  color: var(--search-placeholder);
+  opacity: 1;
+}
+
+.suggestions-divider {
+  display: none;
+  height: 1px;
+  margin: 0 16px;
+  background-color: var(--divider-color);
+}
+
+.search-wrapper.is-open .suggestions-divider {
+  display: block;
+}
+
+.suggestions-list {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 6px 0 10px;
+}
+
+.search-wrapper.is-open .suggestions-list {
+  display: block;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 36px;
+  padding: 6px 18px 6px 16px;
+  color: var(--search-text);
+  font-size: 15px;
+  line-height: 22px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.1s ease;
+}
+
+.suggestion-item.has-rich-meta {
+  min-height: 46px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.suggestion-item.has-thumbnail {
+  padding-left: 10px;
+  gap: 8px;
+}
+
+.suggestion-item:hover,
+.suggestion-item.is-active {
+  background-color: var(--suggestion-hover);
+}
+
+.suggestion-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--search-icon);
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.suggestion-thumb {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  background-color: var(--tile-icon-bg);
+}
+
+.suggestion-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  flex: 1;
+}
+
+.suggestion-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 15px;
+  line-height: 20px;
+}
+
+.suggestion-text strong {
+  font-weight: 600;
+}
+
+.suggestion-subtitle {
+  margin-top: 1px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Shortcuts Grid (560px = 5 x 112px)
+   ========================================================================== */
+
+.shortcuts-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.shortcuts-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 560px;
+  row-gap: 4px;
+}
+
+.shortcut-tile {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 16px 8px 10px;
+  text-decoration: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+  border: none;
+  font-family: inherit;
+  transition: background-color 0.15s ease;
+}
+
+.shortcut-tile:hover,
+.shortcut-tile.menu-open {
+  background-color: var(--tile-hover-bg);
+}
+
+.shortcut-tile.menu-open {
+  z-index: 25;
+}
+
+.shortcut-tile:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.shortcut-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.shortcut-link:focus-visible {
+  outline: none;
+}
+
+.shortcut-icon-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--tile-icon-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  transition: background-color 0.15s ease;
+}
+
+.shortcut-tile-add .shortcut-icon-circle {
+  background-color: var(--tile-add-bg);
+  color: var(--tile-add-icon);
+}
+
+.shortcut-favicon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  display: block;
+}
+
+.shortcut-fallback-letter {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.shortcut-title {
+  margin-top: 12px;
+  max-width: 96px;
+  width: 100%;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  text-align: center;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Shortcut 3-dot menu button */
+.shortcut-menu-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.shortcut-tile:hover .shortcut-menu-btn,
+.shortcut-tile:focus-within .shortcut-menu-btn,
+.shortcut-tile.menu-open .shortcut-menu-btn {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.shortcut-menu-btn:hover {
+  background-color: var(--tile-menu-btn-hover);
+  color: var(--text-primary);
+}
+
+.shortcut-menu-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Shortcut popover menu */
+.shortcut-popover {
+  position: absolute;
+  top: 34px;
+  right: 4px;
+  min-width: 132px;
+  padding: 6px 0;
+  border-radius: 8px;
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--surface-border);
+  box-shadow: var(--menu-shadow);
+  z-index: 30;
+  animation: popoverFadeIn 0.12s ease;
+}
+
+@keyframes popoverFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.shortcut-popover-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.shortcut-popover-item:hover {
+  background-color: var(--surface-hover);
+}
+
+.shortcut-popover-item.is-danger:hover {
+  color: var(--danger);
+}
+
+/* ==========================================================================
+   Bottom-Left Bing Photo Attribution & Bottom-Right "Customize" Button
+   ========================================================================== */
+
+.bg-attribution {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 15;
+  max-width: min(440px, calc(100vw - 168px));
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.26);
+  backdrop-filter: blur(6px);
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  transition: color 0.18s ease, background-color 0.18s ease, opacity 0.25s ease;
+}
+
+.bg-attribution:hover {
+  color: rgba(255, 255, 255, 0.96);
+  background-color: rgba(0, 0, 0, 0.46);
+  text-decoration: underline;
+}
+
+.bg-attribution:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.bg-attribution-icon {
+  flex-shrink: 0;
+  opacity: 0.82;
+}
+
+.bg-attribution-text {
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.customize-btn {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 15;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 11px;
+  border-radius: 20px;
+  border: 1px solid var(--customize-border);
+  background-color: var(--customize-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--customize-text);
+  box-shadow: var(--customize-shadow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    padding 0.24s cubic-bezier(0.2, 0, 0, 1),
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.12s ease;
+}
+
+.customize-btn-icon {
+  flex-shrink: 0;
+}
+
+.customize-btn-label {
+  display: inline-block;
+  max-width: 0;
+  opacity: 0;
+  margin-left: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition:
+    max-width 0.24s cubic-bezier(0.2, 0, 0, 1),
+    opacity 0.18s ease,
+    margin-left 0.24s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.customize-btn:hover,
+.customize-btn:focus-visible {
+  background-color: var(--customize-bg-hover);
+  padding: 0 15px 0 13px;
+}
+
+.customize-btn:hover .customize-btn-label,
+.customize-btn:focus-visible .customize-btn-label {
+  max-width: 96px;
+  opacity: 1;
+  margin-left: 8px;
+}
+
+.customize-btn:active {
+  transform: scale(0.97);
+}
+
+.customize-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Native Right-Side Customize Panel (320px)
+   ========================================================================== */
+
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background-color: transparent;
+}
+
+.customize-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  width: min(320px, 92vw);
+  background-color: var(--drawer-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: var(--text-primary);
+  border-left: 1px solid var(--drawer-border);
+  box-shadow: var(--drawer-shadow);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform 0.24s cubic-bezier(0.2, 0, 0, 1), visibility 0.24s ease;
+}
+
+.customize-drawer.is-open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 12px 12px 16px;
+  flex-shrink: 0;
+}
+
+.drawer-header h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+}
+
+.icon-close-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.icon-close-btn:hover {
+  background-color: var(--control-hover);
+  color: var(--text-primary);
+}
+
+.icon-close-btn:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 6px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Thin 6px modern scrollbar revealed on hover */
+.drawer-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.drawer-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.drawer-body::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 999px;
+}
+
+.drawer-body:hover::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+}
+
+.drawer-body::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+.drawer-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.drawer-section-title {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: var(--text-secondary);
+}
+
+.drawer-section-header .drawer-section-title {
+  margin: 0;
+}
+
+.drawer-section-meta {
+  font-size: 11px;
+  color: var(--text-secondary);
+  opacity: 0.85;
+}
+
+/* Appearance: Horizontal Segmented Control (Dark | Light) */
+.segmented-control {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 10px;
+  background-color: var(--control-bg);
+}
+
+.segmented-option {
+  height: 32px;
+  border: none;
+  border-radius: 7px;
+  background-color: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.segmented-option:hover:not([aria-checked="true"]) {
+  color: var(--text-primary);
+}
+
+.segmented-option[aria-checked="true"] {
+  background-color: var(--control-active-bg);
+  color: var(--text-primary);
+  box-shadow: var(--control-active-shadow);
+}
+
+.segmented-option:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Background Mode: 2x2 Compact Pill/Chip Group */
+.bg-mode-chips {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.mode-chip {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background-color: var(--control-bg);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.mode-chip:hover:not([aria-checked="true"]) {
+  background-color: var(--control-hover);
+  color: var(--text-primary);
+}
+
+.mode-chip[aria-checked="true"] {
+  background-color: var(--chip-active-bg);
+  border-color: var(--chip-active-border);
+  color: var(--chip-active-text);
+}
+
+.mode-chip:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Bing 2-Column Wallpaper Gallery */
+.bing-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.gallery-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-color: var(--control-bg);
+  overflow: hidden;
+  cursor: pointer;
+  display: block;
+  transition: border-color 0.15s ease;
+}
+
+.gallery-card:hover {
+  border-color: rgba(138, 180, 248, 0.45);
+}
+
+.gallery-card:hover .gallery-thumb {
+  transform: scale(1.04);
+}
+
+.gallery-card.is-selected {
+  border-color: var(--accent);
+}
+
+.gallery-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.gallery-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.22s ease;
+}
+
+.gallery-card-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 6px 4px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.68), transparent);
+  color: #ffffff;
+  font-size: 10px;
+  line-height: 13px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.gallery-card:hover .gallery-card-caption {
+  opacity: 1;
+}
+
+.gallery-check {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: var(--accent-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-skeleton {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 8px;
+  background-color: var(--control-bg);
+  animation: skeletonPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes skeletonPulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.gallery-status {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.gallery-retry-btn {
+  border: none;
+  background: transparent;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.gallery-retry-btn:hover {
+  text-decoration: underline;
+}
+
+/* Custom Uploaded Image Card & Controls */
+.local-bg-card {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-color: var(--control-bg);
+  color: var(--text-primary);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.local-bg-card:hover {
+  background-color: var(--control-hover);
+}
+
+.local-bg-card.is-selected {
+  border-color: var(--accent);
+}
+
+.local-bg-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.local-bg-thumb {
+  width: 56px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+}
+
+.local-bg-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1;
+}
+
+.local-bg-title {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.local-bg-sub {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.local-bg-check {
+  position: static;
+  flex-shrink: 0;
+  margin-right: 4px;
+}
+
+.bg-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.bg-actions .drawer-btn {
+  flex: 1;
+}
+
+.drawer-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+}
+
+.drawer-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.drawer-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.drawer-btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.drawer-btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.drawer-btn-ghost {
+  background-color: var(--control-bg);
+  color: var(--text-primary);
+}
+
+.drawer-btn-ghost:hover:not(:disabled) {
+  background-color: var(--control-hover);
+}
+
+.drawer-feedback {
+  margin: 8px 0 0;
+  font-size: 11.5px;
+  line-height: 16px;
+  color: var(--accent);
+}
+
+.drawer-feedback.is-error {
+  color: var(--danger);
+}
+
+/* Top Links Manager (Max 3) */
+.section-add-btn {
+  border: none;
+  background: transparent;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.section-add-btn:hover {
+  background-color: var(--control-hover);
+}
+
+.section-add-btn:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.top-links-manager {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.top-link-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 8px 7px 10px;
+  border-radius: 8px;
+  background-color: var(--control-bg);
+}
+
+.top-link-row-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.top-link-row-name {
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top-link-row-url {
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top-link-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.row-icon-btn {
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.row-icon-btn:hover {
+  background-color: var(--control-hover);
+  color: var(--text-primary);
+}
+
+.row-icon-btn.is-danger:hover {
+  color: var(--danger);
+}
+
+.row-icon-btn:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.top-links-empty {
+  margin: 0;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: var(--control-bg);
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.inline-link-form {
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: var(--control-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inline-input {
+  width: 100%;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: 1px solid var(--input-border);
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 12.5px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.inline-input:focus {
+  border-color: var(--input-border-focus);
+}
+
+.inline-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   Shared Button Styles
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 18px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  border-color: var(--surface-border);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--surface-hover);
+}
+
+/* ==========================================================================
+   Add / Edit Shortcut Modal
+   ========================================================================== */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: var(--backdrop-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: modalFadeIn 0.14s ease;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal {
+  width: min(440px, 100%);
+  padding: 24px;
+  border-radius: 16px;
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--surface-border);
+  box-shadow: var(--surface-shadow);
+  animation: modalScaleIn 0.16s cubic-bezier(0.2, 0, 0, 1);
+}
+
+@keyframes modalScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-title {
+  margin: 0 0 20px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.form-input {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--input-border);
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-input:focus {
+  border-color: var(--input-border-focus);
+  box-shadow: 0 0 0 2px rgba(138, 180, 248, 0.2);
+}
+
+.form-error {
+  margin: -4px 0 0;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--danger);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* ==========================================================================
+   Responsive Adjustments for Small Viewports
+   ========================================================================== */
+
+@media (max-width: 600px) {
+  .google-logo {
+    height: 74px;
+  }
+
+  .logo-container {
+    margin-bottom: 28px;
+  }
+}
